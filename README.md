@@ -50,3 +50,7 @@ from korean_legal_document_parser import LegalParserConfig, RegalDocumentParser
 ```
 
 기존 검증 스크립트 중 일부는 원본 개발 환경의 절대 경로를 포함합니다. repo 안정화 단계에서는 `tests/fixtures/` 기반 테스트로 교체해야 합니다.
+
+## 라이선스
+
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다.
